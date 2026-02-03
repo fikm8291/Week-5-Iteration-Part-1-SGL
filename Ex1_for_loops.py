@@ -12,7 +12,7 @@
 # - for item in collection: Repeat an action for every item in a list or string.
 #
 # HOW TO USE THIS FILE:
-# Read the comments carefully. They contain explanations and examples.
+# Read the comments carefully. They act as your virtual tutor.
 # When you see "TODO", write your code in the space provided.
 # Run the file frequently to check your progress!
 # -------------------------------------------
@@ -28,16 +28,16 @@ print("-------------------------------------------\n"
 # EXPLANATION:
 # The `range(x)` function generates numbers starting from 0 up to (but not including) x.
 # For example, `range(3)` produces: 0, 1, 2.
-# The variable 'i' changes value with every loop.
+# The variable (often called 'i') changes value with every loop iteration.
+
+# SYNTAX EXAMPLE:
+# for x in range(3):
+#     print(f"This is number {x}")
 
 # TODO:
 # 1. Use a for loop with range() to print a message 5 times.
 # 2. Inside the loop, print which repetition it is.
 # 3. Use the loop variable (often called 'i') in your message.
-#
-# Example Code:
-# for i in range(3):
-#     print(f"This is loop number {i}")
 #
 # EXPECTED OUTPUT:
 # Loop number 0
@@ -65,11 +65,15 @@ print("\n-------------------------------------------\n"
 # IMPORTANT: To count from 1 to 10, you must use range(1, 11).
 # If you use range(1, 10), it will stop at 9!
 
+# SYNTAX EXAMPLE:
+# for x in range(5, 0, -1):  # Counts 5, 4, 3, 2, 1
+#     print(x)
+
 # TODO:
 # 1. Write a loop that counts UP from 1 to 10.
 # 2. Print "Blast off!"
 # 3. Write a second loop that counts DOWN from 10 to 1.
-#    (Hint: Use a negative step, e.g., range(10, 0, -1)).
+#    (Hint: Use a negative step e.g. range(10, 0, -1)).
 #
 # EXPECTED OUTPUT:
 # 1
@@ -96,6 +100,11 @@ print("\n-------------------------------------------\n"
 # You can use a variable inside `range()`.
 # However, input() returns a String (text). You must convert it to an Integer (number).
 # If you don't convert it, Python will give you a TypeError.
+
+# SYNTAX EXAMPLE:
+# max_count = int(input("Enter a number: "))
+# for i in range(max_count):
+#     print("Looping...")
 
 # TODO:
 # 1. Ask the user: "How many times should I loop?"
@@ -137,15 +146,12 @@ print("\n-------------------------------------------\n"
 # EXPLANATION:
 # You don't always need `range()`.
 # If you have a string "Hello", you can loop directly over the letters.
-#
-# Example:
-# for char in "Data":
-#     print(char)
-# Output:
-# D
-# a
-# t
-# a
+# The variable 'char' will become 'H', then 'e', then 'l', etc.
+
+# SYNTAX EXAMPLE:
+# my_word = "Python"
+# for letter in my_word:
+#     print(letter)
 
 # TODO:
 # 1. Ask the user to enter a word.
@@ -163,6 +169,11 @@ print("\n-------------------------------------------\n"
 # EXPLANATION:
 # The `step` parameter in range(start, stop, step) allows you to skip numbers.
 # If you start at 0 and step by 2, you get even numbers: 0, 2, 4...
+
+# SYNTAX EXAMPLE:
+# # Prints 0, 5, 10
+# for num in range(0, 15, 5):
+#     print(num)
 
 # TODO:
 # 1. Ask the user to enter a maximum number.
@@ -187,6 +198,12 @@ print("\n-------------------------------------------\n"
 # EXPLANATION:
 # You can put an 'if' statement INSIDE a loop.
 # This allows you to filter data—checking every single item one by one.
+
+# SYNTAX EXAMPLE:
+# sentence = "A B C"
+# for char in sentence:
+#     if char != " ":
+#         print(char)
 
 # TODO:
 # 1. Ask the user for their full name (e.g. "Mary Ann").
@@ -230,6 +247,12 @@ print("\n-------------------------------------------\n"
 # This combines Input, Integer Conversion, Loops, Math, and F-strings.
 # You will loop numbers 1 through 10 (represented by 'i').
 # You will multiply the user's number by 'i'.
+
+# SYNTAX EXAMPLE:
+# num = 5
+# for i in range(1, 4):
+#     total = num * i
+#     print(f"{num} times {i} is {total}")
 
 # TODO:
 # 1. Ask the user for a number (e.g. 7).
